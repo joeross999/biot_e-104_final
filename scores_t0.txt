@@ -1,0 +1,72 @@
+== linear  var_0
+class	reads	aligned%	correct%	clipped%
+none	200000	99.98	97.08	0.58
+== linear  var_50
+class	reads	aligned%	correct%	clipped%
+none	165926	99.98	96.38	0.59
+snp	31548	99.64	97.92	4.82
+indel	2526	97.43	90.86	9.98
+== linear  var_80
+class	reads	aligned%	correct%	clipped%
+none	148537	99.98	95.93	0.58
+snp	47521	99.50	97.65	5.01
+indel	3942	96.58	89.73	10.15
+== linear  var_100
+class	reads	aligned%	correct%	clipped%
+none	137651	99.97	95.68	0.59
+snp	57358	99.34	97.40	5.13
+indel	4991	96.29	89.74	10.26
+== graph_half  var_0
+class	reads	aligned%	correct%	clipped%
+none	200000	99.97	96.99	0.58
+== graph_half  var_50
+class	reads	aligned%	correct%	clipped%
+none	165926	99.98	96.42	0.58
+snp	31548	99.81	98.93	2.70
+indel	2526	97.47	93.51	5.30
+== graph_half  var_80
+class	reads	aligned%	correct%	clipped%
+none	148537	99.98	96.02	0.58
+snp	47521	99.77	98.83	2.77
+indel	3942	97.06	92.85	5.68
+== graph_half  var_100
+class	reads	aligned%	correct%	clipped%
+none	137651	99.97	95.73	0.58
+snp	57358	99.69	98.76	2.84
+indel	4991	96.75	93.05	5.61
+== graph_twothirds  var_0
+class	reads	aligned%	correct%	clipped%
+none	200000	99.98	96.96	0.58
+== graph_twothirds  var_50
+class	reads	aligned%	correct%	clipped%
+none	165926	99.98	96.43	0.58
+snp	31548	99.86	99.17	1.99
+indel	2526	97.70	94.93	4.12
+== graph_twothirds  var_80
+class	reads	aligned%	correct%	clipped%
+none	148537	99.98	96.05	0.58
+snp	47521	99.83	99.06	2.07
+indel	3942	97.67	94.65	4.29
+== graph_twothirds  var_100
+class	reads	aligned%	correct%	clipped%
+none	137651	99.98	95.77	0.58
+snp	57358	99.79	99.03	2.10
+indel	4991	97.66	95.35	3.87
+== graph_full  var_0
+class	reads	aligned%	correct%	clipped%
+none	200000	99.97	96.91	0.58
+== graph_full  var_50
+class	reads	aligned%	correct%	clipped%
+none	165926	99.98	96.45	0.58
+snp	31548	99.98	99.71	0.57
+indel	2526	97.90	97.31	0.95
+== graph_full  var_80
+class	reads	aligned%	correct%	clipped%
+none	148537	99.98	96.11	0.57
+snp	47521	99.97	99.71	0.60
+indel	3942	97.89	97.49	0.91
+== graph_full  var_100
+class	reads	aligned%	correct%	clipped%
+none	137651	99.97	95.85	0.58
+snp	57358	99.96	99.71	0.59
+indel	4991	98.00	97.68	0.62

@@ -1,0 +1,1601 @@
+    3502 hisat2/example/reference/22_20-21M.snp
+    1751 half.snp
+    2335 twothirds.snp
+    7588 total
+Settings:
+  Output files: "indexes/linear.*.ht2"
+  Line rate: 6 (line is 64 bytes)
+  Lines per side: 1 (side is 64 bytes)
+  Offset rate: 4 (one in 16)
+  FTable chars: 10
+  Strings: unpacked
+  Local offset rate: 3 (one in 8)
+  Local fTable chars: 6
+  Local sequence length: 57344
+  Local sequence overlap between two consecutive indexes: 1024
+  Endianness: little
+  Actual local endianness: little
+  Sanity checking: disabled
+  Assertions: disabled
+  Random seed: 0
+  Sizeofs: void*:8, int:4, long:8, size_t:8
+Input files DNA, FASTA:
+  hisat2/example/reference/22_20-21M.fa
+Reading reference sizes
+  Time reading reference sizes: 00:00:00
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:00
+  Time to read SNPs and splice sites: 00:00:00
+Using parameters --bmax 42188 --dcv 1024
+  Doing ahead-of-time memory usage test
+  Passed!  Constructing with these parameters: --bmax 42188 --dcv 1024
+Constructing suffix-array element generator
+Building DifferenceCoverSample
+  Building sPrime
+  Building sPrimeOrder
+  V-Sorting samples
+  V-Sorting samples time: 00:00:00
+  Allocating rank array
+  Ranking v-sort output
+  Ranking v-sort output time: 00:00:00
+  Invoking Larsson-Sadakane on ranks
+  Invoking Larsson-Sadakane on ranks time: 00:00:00
+  Sanity-checking and returning
+Building samples
+Reserving space for 44 sample suffixes
+Generating random suffixes
+QSorting 44 sample offsets, eliminating duplicates
+QSorting sample offsets, eliminating duplicates time: 00:00:00
+Multikey QSorting 44 samples
+  (Using difference cover)
+  Multikey QSorting samples time: 00:00:00
+Calculating bucket sizes
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 5, merged 20; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 3, merged 2; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 2, merged 1; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 1; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 1; iterating...
+Avg bucket size: 28124 (target: 42187)
+Converting suffix-array elements to index image
+Allocating ftab, absorbFtab
+Entering GFM loop
+Getting block 1 of 32
+  Reserving size (42188) for bucket 1
+Getting block 2 of 32
+  Reserving size (42188) for bucket 2
+  Calculating Z arrays for bucket 2
+  Entering block accumulator loop for bucket 2:
+Getting block 3 of 32
+  Reserving size (42188) for bucket 3
+  Calculating Z arrays for bucket 3
+  Entering block accumulator loop for bucket 3:
+  Calculating Z arrays for bucket 1
+  Entering block accumulator loop for bucket 1:
+Getting block 4 of 32
+  Reserving size (42188) for bucket 4
+  Calculating Z arrays for bucket 4
+  Entering block accumulator loop for bucket 4:
+  bucket 2: 10%
+  bucket 1: 10%
+  bucket 3: 10%
+  bucket 4: 10%
+  bucket 2: 20%
+  bucket 1: 20%
+  bucket 3: 20%
+  bucket 4: 20%
+  bucket 2: 30%
+  bucket 1: 30%
+  bucket 3: 30%
+  bucket 4: 30%
+  bucket 1: 40%
+  bucket 2: 40%
+  bucket 3: 40%
+  bucket 4: 40%
+  bucket 1: 50%
+  bucket 2: 50%
+  bucket 3: 50%
+  bucket 1: 60%
+  bucket 4: 50%
+  bucket 2: 60%
+  bucket 3: 60%
+  bucket 1: 70%
+  bucket 4: 60%
+  bucket 2: 70%
+  bucket 1: 80%
+  bucket 3: 70%
+  bucket 2: 80%
+  bucket 4: 70%
+  bucket 1: 90%
+  bucket 3: 80%
+  bucket 2: 90%
+  bucket 4: 80%
+  bucket 1: 100%
+  Sorting block of length 33110 for bucket 1
+  (Using difference cover)
+  bucket 3: 90%
+  bucket 2: 100%
+  Sorting block of length 28333 for bucket 2
+  (Using difference cover)
+  bucket 4: 90%
+  bucket 3: 100%
+  Sorting block of length 20699 for bucket 3
+  (Using difference cover)
+  bucket 4: 100%
+  Sorting block of length 24629 for bucket 4
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 20700 for bucket 3
+  Sorting block time: 00:00:00
+Returning block of 28334 for bucket 2
+  Sorting block time: 00:00:00
+Returning block of 33111 for bucket 1
+  Sorting block time: 00:00:00
+Returning block of 24630 for bucket 4
+Getting block 5 of 32
+  Reserving size (42188) for bucket 5
+  Calculating Z arrays for bucket 5
+  Entering block accumulator loop for bucket 5:
+Getting block 6 of 32
+  Reserving size (42188) for bucket 6
+  Calculating Z arrays for bucket 6
+  Entering block accumulator loop for bucket 6:
+  bucket 5: 10%
+Getting block 7 of 32
+  Reserving size (42188) for bucket 7
+  Calculating Z arrays for bucket 7
+  Entering block accumulator loop for bucket 7:
+Getting block 8 of 32
+  Reserving size (42188) for bucket 8
+  Calculating Z arrays for bucket 8
+  Entering block accumulator loop for bucket 8:
+  bucket 6: 10%
+  bucket 5: 20%
+  bucket 8: 10%
+  bucket 7: 10%
+  bucket 6: 20%
+  bucket 5: 30%
+  bucket 8: 20%
+  bucket 7: 20%
+  bucket 6: 30%
+  bucket 8: 30%
+  bucket 7: 30%
+  bucket 5: 40%
+  bucket 6: 40%
+  bucket 7: 40%
+  bucket 5: 50%
+  bucket 8: 40%
+  bucket 5: 60%
+  bucket 6: 50%
+  bucket 7: 50%
+  bucket 8: 50%
+  bucket 6: 60%
+  bucket 5: 70%
+  bucket 7: 60%
+  bucket 8: 60%
+  bucket 5: 80%
+  bucket 6: 70%
+  bucket 7: 70%
+  bucket 8: 70%
+  bucket 5: 90%
+  bucket 6: 80%
+  bucket 7: 80%
+  bucket 8: 80%
+  bucket 5: 100%
+  Sorting block of length 18308 for bucket 5
+  (Using difference cover)
+  bucket 6: 90%
+  bucket 8: 90%
+  bucket 7: 90%
+  bucket 6: 100%
+  Sorting block of length 40348 for bucket 6
+  (Using difference cover)
+  bucket 8: 100%
+  Sorting block of length 16436 for bucket 8
+  (Using difference cover)
+  bucket 7: 100%
+  Sorting block of length 28251 for bucket 7
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 18309 for bucket 5
+Getting block 9 of 32
+  Reserving size (42188) for bucket 9
+  Calculating Z arrays for bucket 9
+  Entering block accumulator loop for bucket 9:
+  Sorting block time: 00:00:00
+Returning block of 16437 for bucket 8
+Getting block 10 of 32
+  Reserving size (42188) for bucket 10
+  Calculating Z arrays for bucket 10
+  Entering block accumulator loop for bucket 10:
+  bucket 9: 10%
+  Sorting block time: 00:00:00
+Returning block of 28252 for bucket 7
+  bucket 10: 10%
+  bucket 9: 20%
+  Sorting block time: 00:00:00
+Returning block of 40349 for bucket 6
+Getting block 11 of 32
+  Reserving size (42188) for bucket 11
+  Calculating Z arrays for bucket 11
+  Entering block accumulator loop for bucket 11:
+  bucket 10: 20%
+  bucket 9: 30%
+Getting block 12 of 32
+  Reserving size (42188) for bucket 12
+  Calculating Z arrays for bucket 12
+  Entering block accumulator loop for bucket 12:
+  bucket 11: 10%
+  bucket 10: 30%
+  bucket 9: 40%
+  bucket 12: 10%
+  bucket 11: 20%
+  bucket 10: 40%
+  bucket 9: 50%
+  bucket 12: 20%
+  bucket 11: 30%
+  bucket 10: 50%
+  bucket 12: 30%
+  bucket 9: 60%
+  bucket 11: 40%
+  bucket 10: 60%
+  bucket 12: 40%
+  bucket 9: 70%
+  bucket 11: 50%
+  bucket 10: 70%
+  bucket 12: 50%
+  bucket 9: 80%
+  bucket 11: 60%
+  bucket 10: 80%
+  bucket 12: 60%
+  bucket 9: 90%
+  bucket 11: 70%
+  bucket 10: 90%
+  bucket 12: 70%
+  bucket 11: 80%
+  bucket 9: 100%
+  Sorting block of length 41845 for bucket 9
+  (Using difference cover)
+  bucket 10: 100%
+  Sorting block of length 41279 for bucket 10
+  (Using difference cover)
+  bucket 12: 80%
+  bucket 11: 90%
+  bucket 12: 90%
+  bucket 11: 100%
+  Sorting block of length 17077 for bucket 11
+  (Using difference cover)
+  bucket 12: 100%
+  Sorting block of length 31494 for bucket 12
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 17078 for bucket 11
+Getting block 13 of 32
+  Reserving size (42188) for bucket 13
+  Calculating Z arrays for bucket 13
+  Entering block accumulator loop for bucket 13:
+  Sorting block time: 00:00:00
+Returning block of 41846 for bucket 9
+  Sorting block time: 00:00:00
+Returning block of 41280 for bucket 10
+  bucket 13: 10%
+  Sorting block time: 00:00:00
+Returning block of 31495 for bucket 12
+  bucket 13: 20%
+Getting block 14 of 32
+  Reserving size (42188) for bucket 14
+  Calculating Z arrays for bucket 14
+  Entering block accumulator loop for bucket 14:
+Getting block 15 of 32
+  Reserving size (42188) for bucket 15
+  Calculating Z arrays for bucket 15
+  Entering block accumulator loop for bucket 15:
+Getting block 16 of 32
+  Reserving size (42188) for bucket 16
+  Calculating Z arrays for bucket 16
+  Entering block accumulator loop for bucket 16:
+  bucket 13: 30%
+  bucket 14: 10%
+  bucket 15: 10%
+  bucket 16: 10%
+  bucket 13: 40%
+  bucket 14: 20%
+  bucket 15: 20%
+  bucket 13: 50%
+  bucket 16: 20%
+  bucket 14: 30%
+  bucket 13: 60%
+  bucket 15: 30%
+  bucket 16: 30%
+  bucket 14: 40%
+  bucket 13: 70%
+  bucket 15: 40%
+  bucket 16: 40%
+  bucket 14: 50%
+  bucket 13: 80%
+  bucket 15: 50%
+  bucket 13: 90%
+  bucket 14: 60%
+  bucket 16: 50%
+  bucket 15: 60%
+  bucket 13: 100%
+  Sorting block of length 14737 for bucket 13
+  (Using difference cover)
+  bucket 14: 70%
+  bucket 16: 60%
+  bucket 15: 70%
+  bucket 14: 80%
+  Sorting block time: 00:00:00
+Returning block of 14738 for bucket 13
+Getting block 17 of 32
+  Reserving size (42188) for bucket 17
+  Calculating Z arrays for bucket 17
+  bucket 16: 70%
+  Entering block accumulator loop for bucket 17:
+  bucket 15: 80%
+  bucket 14: 90%
+  bucket 17: 10%
+  bucket 16: 80%
+  bucket 15: 90%
+  bucket 14: 100%
+  Sorting block of length 34402 for bucket 14
+  (Using difference cover)
+  bucket 17: 20%
+  bucket 15: 100%
+  Sorting block of length 31341 for bucket 15
+  (Using difference cover)
+  bucket 16: 90%
+  bucket 17: 30%
+  bucket 16: 100%
+  Sorting block of length 31149 for bucket 16
+  (Using difference cover)
+  bucket 17: 40%
+  Sorting block time: 00:00:00
+Returning block of 34403 for bucket 14
+  Sorting block time: 00:00:00
+Returning block of 31342 for bucket 15
+  bucket 17: 50%
+Getting block 18 of 32
+  Reserving size (42188) for bucket 18
+  Calculating Z arrays for bucket 18
+  Entering block accumulator loop for bucket 18:
+Getting block 19 of 32
+  Reserving size (42188) for bucket 19
+  Calculating Z arrays for bucket 19
+  Entering block accumulator loop for bucket 19:
+  Sorting block time: 00:00:00
+Returning block of 31150 for bucket 16
+  bucket 17: 60%
+  bucket 18: 10%
+Getting block 20 of 32
+  Reserving size (42188) for bucket 20
+  Calculating Z arrays for bucket 20
+  Entering block accumulator loop for bucket 20:
+  bucket 19: 10%
+  bucket 17: 70%
+  bucket 18: 20%
+  bucket 20: 10%
+  bucket 19: 20%
+  bucket 17: 80%
+  bucket 18: 30%
+  bucket 20: 20%
+  bucket 17: 90%
+  bucket 19: 30%
+  bucket 18: 40%
+  bucket 20: 30%
+  bucket 17: 100%
+  Sorting block of length 41526 for bucket 17
+  (Using difference cover)
+  bucket 19: 40%
+  bucket 18: 50%
+  bucket 20: 40%
+  bucket 19: 50%
+  bucket 18: 60%
+  bucket 20: 50%
+  bucket 18: 70%
+  bucket 19: 60%
+  bucket 20: 60%
+  bucket 19: 70%
+  bucket 18: 80%
+  Sorting block time: 00:00:00
+Returning block of 41527 for bucket 17
+  bucket 20: 70%
+  bucket 18: 90%
+Getting block 21 of 32
+  Reserving size (42188) for bucket 21
+  Calculating Z arrays for bucket 21
+  Entering block accumulator loop for bucket 21:
+  bucket 19: 80%
+  bucket 20: 80%
+  bucket 18: 100%
+  Sorting block of length 15657 for bucket 18
+  (Using difference cover)
+  bucket 21: 10%
+  bucket 19: 90%
+  bucket 20: 90%
+  bucket 19: 100%
+  Sorting block of length 45013 for bucket 19
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 15658 for bucket 18
+  bucket 21: 20%
+  bucket 20: 100%
+  Sorting block of length 293 for bucket 20
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 294 for bucket 20
+Getting block 22 of 32
+  Reserving size (42188) for bucket 22
+  Calculating Z arrays for bucket 22
+  Entering block accumulator loop for bucket 22:
+Getting block 23 of 32
+  Reserving size (42188) for bucket 23
+  Calculating Z arrays for bucket 23
+  Entering block accumulator loop for bucket 23:
+  bucket 21: 30%
+  bucket 22: 10%
+  bucket 23: 10%
+  bucket 21: 40%
+  bucket 22: 20%
+  bucket 23: 20%
+  bucket 21: 50%
+  bucket 22: 30%
+  Sorting block time: 00:00:00
+Returning block of 45014 for bucket 19
+  bucket 23: 30%
+  bucket 21: 60%
+  bucket 22: 40%
+Getting block 24 of 32
+  Reserving size (42188) for bucket 24
+  Calculating Z arrays for bucket 24
+  Entering block accumulator loop for bucket 24:
+  bucket 23: 40%
+  bucket 22: 50%
+  bucket 21: 70%
+  bucket 23: 50%
+  bucket 24: 10%
+  bucket 23: 60%
+  bucket 22: 60%
+  bucket 21: 80%
+  bucket 24: 20%
+  bucket 23: 70%
+  bucket 22: 70%
+  bucket 21: 90%
+  bucket 24: 30%
+  bucket 22: 80%
+  bucket 23: 80%
+  bucket 21: 100%
+  Sorting block of length 11982 for bucket 21
+  (Using difference cover)
+  bucket 24: 40%
+  bucket 22: 90%
+  bucket 23: 90%
+  Sorting block time: 00:00:00
+Returning block of 11983 for bucket 21
+Getting block 25 of 32
+  Reserving size (42188) for bucket 25
+  Calculating Z arrays for bucket 25
+  Entering block accumulator loop for bucket 25:
+  bucket 24: 50%
+  bucket 22: 100%
+  Sorting block of length 35336 for bucket 22
+  (Using difference cover)
+  bucket 23: 100%
+  Sorting block of length 26446 for bucket 23
+  (Using difference cover)
+  bucket 24: 60%
+  bucket 25: 10%
+  bucket 24: 70%
+  bucket 25: 20%
+  Sorting block time: 00:00:00
+Returning block of 26447 for bucket 23
+  Sorting block time: 00:00:00
+Returning block of 35337 for bucket 22
+Getting block 26 of 32
+  Reserving size (42188) for bucket 26
+  Calculating Z arrays for bucket 26
+  bucket 24: 80%
+  Entering block accumulator loop for bucket 26:
+  bucket 25: 30%
+Getting block 27 of 32
+  Reserving size (42188) for bucket 27
+  Calculating Z arrays for bucket 27
+  Entering block accumulator loop for bucket 27:
+  bucket 26: 10%
+  bucket 24: 90%
+  bucket 25: 40%
+  bucket 26: 20%
+  bucket 27: 10%
+  bucket 24: 100%
+  Sorting block of length 19880 for bucket 24
+  (Using difference cover)
+  bucket 26: 30%
+  bucket 27: 20%
+  bucket 25: 50%
+  Sorting block time: 00:00:00
+Returning block of 19881 for bucket 24
+  bucket 27: 30%
+  bucket 26: 40%
+Getting block 28 of 32
+  Reserving size (42188) for bucket 28
+  Calculating Z arrays for bucket 28
+  Entering block accumulator loop for bucket 28:
+  bucket 25: 60%
+  bucket 26: 50%
+  bucket 27: 40%
+  bucket 28: 10%
+  bucket 25: 70%
+  bucket 26: 60%
+  bucket 27: 50%
+  bucket 28: 20%
+  bucket 25: 80%
+  bucket 26: 70%
+  bucket 27: 60%
+  bucket 28: 30%
+  bucket 26: 80%
+  bucket 25: 90%
+  bucket 27: 70%
+  bucket 28: 40%
+  bucket 26: 90%
+  bucket 25: 100%
+  Sorting block of length 37160 for bucket 25
+  (Using difference cover)
+  bucket 27: 80%
+  bucket 28: 50%
+  bucket 26: 100%
+  Sorting block of length 15651 for bucket 26
+  (Using difference cover)
+  bucket 27: 90%
+  bucket 28: 60%
+  Sorting block time: 00:00:00
+Returning block of 15652 for bucket 26
+  bucket 27: 100%
+  Sorting block of length 32336 for bucket 27
+  (Using difference cover)
+  bucket 28: 70%
+Getting block 29 of 32
+  Reserving size (42188) for bucket 29
+  Calculating Z arrays for bucket 29
+  Entering block accumulator loop for bucket 29:
+  bucket 28: 80%
+  Sorting block time: 00:00:00
+Returning block of 37161 for bucket 25
+  bucket 29: 10%
+Getting block 30 of 32
+  Reserving size (42188) for bucket 30
+  Calculating Z arrays for bucket 30
+  Entering block accumulator loop for bucket 30:
+  bucket 28: 90%
+  bucket 29: 20%
+  Sorting block time: 00:00:00
+Returning block of 32337 for bucket 27
+  bucket 28: 100%
+  Sorting block of length 36669 for bucket 28
+  (Using difference cover)
+  bucket 30: 10%
+  bucket 29: 30%
+Getting block 31 of 32
+  Reserving size (42188) for bucket 31
+  Calculating Z arrays for bucket 31
+  Entering block accumulator loop for bucket 31:
+  bucket 30: 20%
+  bucket 29: 40%
+  bucket 31: 10%
+  bucket 30: 30%
+  bucket 29: 50%
+  bucket 31: 20%
+  Sorting block time: 00:00:00
+Returning block of 36670 for bucket 28
+  bucket 30: 40%
+  bucket 29: 60%
+  bucket 31: 30%
+Getting block 32 of 32
+  Reserving size (42188) for bucket 32
+  Calculating Z arrays for bucket 32
+  Entering block accumulator loop for bucket 32:
+  bucket 30: 50%
+  bucket 32: 10%
+  bucket 31: 40%
+  bucket 29: 70%
+  bucket 30: 60%
+  bucket 32: 20%
+  bucket 29: 80%
+  bucket 31: 50%
+  bucket 32: 30%
+  bucket 30: 70%
+  bucket 29: 90%
+  bucket 31: 60%
+  bucket 32: 40%
+  bucket 32: 50%
+  bucket 30: 80%
+  bucket 29: 100%
+  Sorting block of length 35447 for bucket 29
+  (Using difference cover)
+  bucket 31: 70%
+  bucket 32: 60%
+  bucket 30: 90%
+  bucket 31: 80%
+  bucket 32: 70%
+  bucket 32: 80%
+  bucket 30: 100%
+  Sorting block of length 25669 for bucket 30
+  (Using difference cover)
+  bucket 31: 90%
+  bucket 32: 90%
+  Sorting block time: 00:00:00
+Returning block of 35448 for bucket 29
+  bucket 31: 100%
+  Sorting block of length 37682 for bucket 31
+  (Using difference cover)
+  bucket 32: 100%
+  Sorting block of length 29784 for bucket 32
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 25670 for bucket 30
+  Sorting block time: 00:00:00
+Returning block of 29785 for bucket 32
+  Sorting block time: 00:00:00
+Returning block of 37683 for bucket 31
+Exited GFM loop
+fchr[A]: 0
+fchr[C]: 211155
+fchr[G]: 447355
+fchr[T]: 684467
+fchr[$]: 900000
+Exiting GFM::buildToDisk()
+Returning from initFromVector
+Wrote 4494550 bytes to primary GFM file: indexes/linear.1.ht2
+Wrote 225008 bytes to secondary GFM file: indexes/linear.2.ht2
+Re-opening _in1 and _in2 as input streams
+Returning from GFM constructor
+Returning from initFromVector
+Wrote 411693 bytes to primary GFM file: indexes/linear.5.ht2
+Wrote 229134 bytes to secondary GFM file: indexes/linear.6.ht2
+Re-opening _in5 and _in5 as input streams
+Returning from HGFM constructor
+Headers:
+    len: 900000
+    gbwtLen: 900001
+    nodes: 900001
+    sz: 225000
+    gbwtSz: 225001
+    lineRate: 6
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 0
+    eftabSz: 0
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 56251
+    offsSz: 225004
+    lineSz: 64
+    sideSz: 64
+    sideGbwtSz: 48
+    sideGbwtLen: 192
+    numSides: 4688
+    numLines: 4688
+    gbwtTotLen: 300032
+    gbwtTotSz: 300032
+    reverse: 0
+    linearFM: Yes
+Total time for call to driver() for forward index: 00:00:00
+        0.23 real         0.57 user         0.04 sys
+           102662144  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                7869  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                1315  involuntary context switches
+          6730758116  instructions retired
+          1910738712  cycles elapsed
+           102171320  peak memory footprint
+Settings:
+  Output files: "indexes/graph_full.*.ht2"
+  Line rate: 7 (line is 128 bytes)
+  Lines per side: 1 (side is 128 bytes)
+  Offset rate: 4 (one in 16)
+  FTable chars: 10
+  Strings: unpacked
+  Local offset rate: 3 (one in 8)
+  Local fTable chars: 6
+  Local sequence length: 57344
+  Local sequence overlap between two consecutive indexes: 1024
+  Endianness: little
+  Actual local endianness: little
+  Sanity checking: disabled
+  Assertions: disabled
+  Random seed: 0
+  Sizeofs: void*:8, int:4, long:8, size_t:8
+Input files DNA, FASTA:
+  hisat2/example/reference/22_20-21M.fa
+Reading reference sizes
+  Time reading reference sizes: 00:00:00
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:00
+  Time to read SNPs and splice sites: 00:00:00
+Generation 0 (907068 -> 907068 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 1 (910570 -> 910570 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 2 (917574 -> 917574 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 3 (931582 -> 931582 nodes, 0 ranks)
+BUILT FROM_INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+RESIZE NODES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 959602
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORT NODES: 0
+MERGE, UPDATE RANK: 0
+Generation 4 (959602 -> 940657 nodes, 803404 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 940657
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 5 (949741 -> 946004 nodes, 883204 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 946004
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 1
+BUILD TABLE: 1
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 1
+Generation 6 (953486 -> 950077 nodes, 916044 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 950077
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 7 (955700 -> 952624 nodes, 932255 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 952624
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 8 (956721 -> 954036 nodes, 944462 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 954036
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 9 (956059 -> 954719 nodes, 952732 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 954719
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 10 (955034 -> 954774 nodes, 954774 ranks)
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 954774
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+Generating edges... 
+NODE.TO -> GENOME POS: 0
+BUILD FROM_INDEX 0
+COUNTED NEW EDGES: 0
+MADE NEW EDGES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 224989
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 251833
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 252331
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 229205
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORTED NEW EDGES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 954774
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+RE-SORTED NODES: 0
+PROCESS EDGES: 0
+REMOVE Y: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 958359
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORT, Make index: 0
+TOTAL: 0
+Allocating ftab, absorbFtab
+Entering GFM loop
+Exited GFM loop
+fchr[A]: 0
+fchr[C]: 224989
+fchr[G]: 476822
+fchr[T]: 729153
+fchr[$]: 958358
+Exiting GFM::buildToDisk()
+Returning from initFromVector
+Wrote 4789374 bytes to primary GFM file: indexes/graph_full.1.ht2
+Wrote 238700 bytes to secondary GFM file: indexes/graph_full.2.ht2
+Re-opening _in1 and _in2 as input streams
+Returning from GFM constructor
+Returning from initFromVector
+Wrote 678405 bytes to primary GFM file: indexes/graph_full.5.ht2
+Wrote 238590 bytes to secondary GFM file: indexes/graph_full.6.ht2
+Re-opening _in5 and _in5 as input streams
+Returning from HGFM constructor
+Headers:
+    len: 900000
+    gbwtLen: 958359
+    nodes: 954773
+    sz: 450000
+    gbwtSz: 479180
+    lineRate: 7
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 0
+    eftabSz: 0
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 59674
+    offsSz: 238696
+    lineSz: 128
+    sideSz: 128
+    sideGbwtSz: 104
+    sideGbwtLen: 208
+    numSides: 4608
+    numLines: 4608
+    gbwtTotLen: 589824
+    gbwtTotSz: 589824
+    reverse: 0
+    linearFM: No
+Total time for call to driver() for forward index: 00:00:02
+        1.87 real         2.21 user         0.12 sys
+           244498432  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               20594  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                3878  involuntary context switches
+         18212523247  instructions retired
+          7363248114  cycles elapsed
+           193774672  peak memory footprint
+Settings:
+  Output files: "indexes/graph_half.*.ht2"
+  Line rate: 7 (line is 128 bytes)
+  Lines per side: 1 (side is 128 bytes)
+  Offset rate: 4 (one in 16)
+  FTable chars: 10
+  Strings: unpacked
+  Local offset rate: 3 (one in 8)
+  Local fTable chars: 6
+  Local sequence length: 57344
+  Local sequence overlap between two consecutive indexes: 1024
+  Endianness: little
+  Actual local endianness: little
+  Sanity checking: disabled
+  Assertions: disabled
+  Random seed: 0
+  Sizeofs: void*:8, int:4, long:8, size_t:8
+Input files DNA, FASTA:
+  hisat2/example/reference/22_20-21M.fa
+Reading reference sizes
+  Time reading reference sizes: 00:00:00
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:00
+  Time to read SNPs and splice sites: 00:00:00
+Generation 0 (903518 -> 903518 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 1 (905269 -> 905269 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 2 (908771 -> 908771 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 3 (915775 -> 915775 nodes, 0 ranks)
+BUILT FROM_INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+RESIZE NODES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 929787
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORT NODES: 0
+MERGE, UPDATE RANK: 0
+Generation 4 (929787 -> 920261 nodes, 786716 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 920261
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 5 (924602 -> 922886 nodes, 862104 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 922886
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 6 (926327 -> 924920 nodes, 892071 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 924920
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 7 (927500 -> 926144 nodes, 906868 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 926144
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 8 (928037 -> 926915 nodes, 918101 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 926915
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 9 (928284 -> 927724 nodes, 925792 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 927724
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 10 (928030 -> 927812 nodes, 927812 ranks)
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 927812
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+Generating edges... 
+NODE.TO -> GENOME POS: 0
+BUILD FROM_INDEX 0
+COUNTED NEW EDGES: 1
+MADE NEW EDGES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 218376
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 243900
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 244777
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 222533
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORTED NEW EDGES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 927812
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+RE-SORTED NODES: 0
+PROCESS EDGES: 0
+REMOVE Y: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 929587
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORT, Make index: 0
+TOTAL: 1
+Allocating ftab, absorbFtab
+Entering GFM loop
+Exited GFM loop
+fchr[A]: 0
+fchr[C]: 218376
+fchr[G]: 462276
+fchr[T]: 707053
+fchr[$]: 929586
+Exiting GFM::buildToDisk()
+Returning from initFromVector
+Wrote 4769438 bytes to primary GFM file: indexes/graph_half.1.ht2
+Wrote 231960 bytes to secondary GFM file: indexes/graph_half.2.ht2
+Re-opening _in1 and _in2 as input streams
+Returning from GFM constructor
+Returning from initFromVector
+Wrote 666861 bytes to primary GFM file: indexes/graph_half.5.ht2
+Wrote 233762 bytes to secondary GFM file: indexes/graph_half.6.ht2
+Re-opening _in5 and _in5 as input streams
+Returning from HGFM constructor
+Headers:
+    len: 900000
+    gbwtLen: 929587
+    nodes: 927811
+    sz: 450000
+    gbwtSz: 464794
+    lineRate: 7
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 0
+    eftabSz: 0
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 57989
+    offsSz: 231956
+    lineSz: 128
+    sideSz: 128
+    sideGbwtSz: 104
+    sideGbwtLen: 208
+    numSides: 4470
+    numLines: 4470
+    gbwtTotLen: 572160
+    gbwtTotSz: 572160
+    reverse: 0
+    linearFM: No
+Total time for call to driver() for forward index: 00:00:02
+        1.81 real         1.95 user         0.10 sys
+           231751680  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               16740  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   6  voluntary context switches
+                3813  involuntary context switches
+         16337355757  instructions retired
+          6434862220  cycles elapsed
+           214582304  peak memory footprint
+Settings:
+  Output files: "indexes/graph_twothirds.*.ht2"
+  Line rate: 7 (line is 128 bytes)
+  Lines per side: 1 (side is 128 bytes)
+  Offset rate: 4 (one in 16)
+  FTable chars: 10
+  Strings: unpacked
+  Local offset rate: 3 (one in 8)
+  Local fTable chars: 6
+  Local sequence length: 57344
+  Local sequence overlap between two consecutive indexes: 1024
+  Endianness: little
+  Actual local endianness: little
+  Sanity checking: disabled
+  Assertions: disabled
+  Random seed: 0
+  Sizeofs: void*:8, int:4, long:8, size_t:8
+Input files DNA, FASTA:
+  hisat2/example/reference/22_20-21M.fa
+Reading reference sizes
+  Time reading reference sizes: 00:00:00
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:00
+  Time to read SNPs and splice sites: 00:00:00
+Generation 0 (904715 -> 904715 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 1 (907050 -> 907050 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 2 (911720 -> 911720 nodes, 0 ranks)
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+Generation 3 (921060 -> 921060 nodes, 0 ranks)
+BUILT FROM_INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+RESIZE NODES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 939744
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORT NODES: 0
+MERGE, UPDATE RANK: 0
+Generation 4 (939744 -> 927024 nodes, 792293 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 927024
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 5 (932913 -> 930520 nodes, 869109 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 930520
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 6 (935171 -> 932998 nodes, 899847 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 932998
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 7 (936412 -> 934420 nodes, 914809 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 934420
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 8 (936839 -> 935346 nodes, 926207 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 935346
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 9 (936994 -> 936334 nodes, 934347 ranks)
+ALLOCATE FROM_TABLE: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 936334
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+BUILD TABLE: 0
+BUILD INDEX: 0
+COUNTED NEW NODES: 0
+COUNTED TEMP NODES: 0
+RESIZED NODES: 0
+RESIZED NODES: 0
+MADE NEW NODES: 0
+MERGEUPDATERANK: 0
+TOTAL TIME: 0
+Generation 10 (936649 -> 936431 nodes, 936431 ranks)
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 936431
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+Generating edges... 
+NODE.TO -> GENOME POS: 0
+BUILD FROM_INDEX 0
+COUNTED NEW EDGES: 0
+MADE NEW EDGES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 220466
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 246428
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 247124
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 224780
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORTED NEW EDGES: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 936431
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+RE-SORTED NODES: 0
+PROCESS EDGES: 0
+REMOVE Y: 0
+COUNT NUMBER IN EACH BIN: 0
+FINISHED FIRST ROUND: 0
+1 938799
+0 0
+0 0
+0 0
+FINISHED RECURSIVE SORTS: 0
+SORT, Make index: 0
+TOTAL: 0
+Allocating ftab, absorbFtab
+Entering GFM loop
+Exited GFM loop
+fchr[A]: 0
+fchr[C]: 220466
+fchr[G]: 466894
+fchr[T]: 714018
+fchr[$]: 938798
+Exiting GFM::buildToDisk()
+Returning from initFromVector
+Wrote 4775830 bytes to primary GFM file: indexes/graph_twothirds.1.ht2
+Wrote 234112 bytes to secondary GFM file: indexes/graph_twothirds.2.ht2
+Re-opening _in1 and _in2 as input streams
+Returning from GFM constructor
+Returning from initFromVector
+Wrote 670709 bytes to primary GFM file: indexes/graph_twothirds.5.ht2
+Wrote 235260 bytes to secondary GFM file: indexes/graph_twothirds.6.ht2
+Re-opening _in5 and _in5 as input streams
+Returning from HGFM constructor
+Headers:
+    len: 900000
+    gbwtLen: 938799
+    nodes: 936430
+    sz: 450000
+    gbwtSz: 469400
+    lineRate: 7
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 0
+    eftabSz: 0
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 58527
+    offsSz: 234108
+    lineSz: 128
+    sideSz: 128
+    sideGbwtSz: 104
+    sideGbwtLen: 208
+    numSides: 4514
+    numLines: 4514
+    gbwtTotLen: 577792
+    gbwtTotSz: 577792
+    reverse: 0
+    linearFM: No
+Total time for call to driver() for forward index: 00:00:02
+        1.87 real         2.17 user         0.11 sys
+           259112960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               22588  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   8  voluntary context switches
+                4818  involuntary context switches
+         17827909379  instructions retired
+          7166642733  cycles elapsed
+           208389200  peak memory footprint
+4.0K	indexes/linear.8.ht2
+ 40K	indexes/graph_full.8.ht2
+ 20K	indexes/graph_half.8.ht2
+ 28K	indexes/graph_twothirds.8.ht2
