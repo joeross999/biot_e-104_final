@@ -10,4 +10,4 @@ Charts created for my report can be seen in the visualization.ipynb notebook.
 
 > Due to course policy, report will not be published until after grading.
 
-If planning to rerun the sampler and index creation, you must install HISAT2.  The project expects installation at `.hisat2`.  Follow instructions at https://github.com/daehwankimlab/hisat2 
+If planning to rerun the sampler and index creation, you must install HISAT2.  The project expects installation at `./hisat2`.  Follow instructions at https://github.com/daehwankimlab/hisat2 
